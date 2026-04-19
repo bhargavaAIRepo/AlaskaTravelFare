@@ -1,0 +1,8 @@
+﻿{
+  "name": "travelconciergeai",
+  "version": "1.0.0",
+  "agent": {
+    "path": "app/travelconciergeai",
+    "start": "uv run python server.py"
+  }
+}
